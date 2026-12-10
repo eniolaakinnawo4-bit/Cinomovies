@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080808" />
+    <title>Cinema - Discover Great Films</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Cinema home"><span class="brand-mark">C</span><span>CINEMA</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="active" href="#discover">Discover</a><a href="#collections">Collections</a><a href="#favorites">Favorites</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="searchToggle" aria-label="Open search"><svg viewBox="0 0 24 24"><path d="m21 21-4.35-4.35m1.35-5.15a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z"/></svg></button>
+        <button class="avatar" aria-label="Account">N</button>
+      </div>
+    </header>
+    <main>
+      <section class="hero" id="discover">
+        <div class="hero-backdrop"></div>
+        <div class="hero-content">
+          <p class="eyebrow">FEATURED TODAY</p>
+          <h1>THE LAST<br/><em>VOYAGE</em></h1>
+          <div class="hero-meta"><span>2025</span><i></i><span>Adventure</span><i></i><span>Drama</span><b>* 8.7</b></div>
+          <p class="hero-description">After a forgotten signal draws them beyond the known sea, a divided crew discovers that the edge of the map holds a secret worth crossing for.</p>
+          <div class="hero-actions">
+            <button class="primary-button" id="watchFeatured"><svg viewBox="0 0 24 24"><path d="m8 5 11 7-11 7V5Z"/></svg>Watch trailer</button>
+            <button class="save-button" id="saveFeatured" aria-label="Add to favorites"><svg viewBox="0 0 24 24"><path d="M12 21S4 16.4 4 9.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 16.4 12 21 12 21Z"/></svg></button>
+          </div>
+        </div>
+      </section>
+      <section class="catalog" id="collections">
+        <div class="catalog-heading">
+          <div><p class="eyebrow">EXPLORE</p><h2>Popular now</h2></div>
+          <div class="search-wrap" id="searchWrap"><svg viewBox="0 0 24 24"><path d="m21 21-4.35-4.35m1.35-5.15a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z"/></svg><input id="searchInput" type="search" placeholder="Search movies" aria-label="Search movies" /></div>
+        </div>
+        <div class="filters" id="filters" aria-label="Filter movies by genre">
+          <button class="filter active" data-genre="All">All</button><button class="filter" data-genre="Drama">Drama</button><button class="filter" data-genre="Sci-Fi">Sci-Fi</button><button class="filter" data-genre="Adventure">Adventure</button><button class="filter" data-genre="Crime">Crime</button><button class="filter" data-genre="Thriller">Thriller</button>
+        </div>
+        <div class="movie-grid" id="movieGrid"></div>
+        <p class="empty-state" id="emptyState" hidden>No movies found.</p>
+      </section>
+    </main>
+    <dialog class="trailer-modal" id="trailerModal">
+      <button class="modal-close" id="modalClose" aria-label="Close">x</button>
+      <div class="modal-art" id="modalArt"><div class="modal-play">&#9654;</div></div>
+      <div class="modal-copy"><p class="eyebrow" id="modalGenre"></p><h2 id="modalTitle"></h2><p id="modalDescription"></p><div class="modal-meta" id="modalMeta"></div></div>
+    </dialog>
+    <script src="script.js"></script>
+  </body>
+</html>
